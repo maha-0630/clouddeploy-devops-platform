@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CloudDeploy | DevOps Deployment Platform</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">☁</div>
+            <div>
+                <h2>CloudDeploy</h2>
+                <span>DevOps Platform</span>
+            </div>
+        </div>
+
+        <nav class="navigation">
+
+            <p class="nav-title">WORKSPACE</p>
+
+            <a href="#" class="nav-item active">
+                <span>▦</span>
+                Dashboard
+            </a>
+
+            <a href="#deployments" class="nav-item">
+                <span>↗</span>
+                Deployments
+            </a>
+
+            <a href="#pipeline" class="nav-item">
+                <span>⚡</span>
+                CI/CD Pipeline
+            </a>
+
+            <a href="#infrastructure" class="nav-item">
+                <span>◈</span>
+                Infrastructure
+            </a>
+
+            <p class="nav-title">MANAGEMENT</p>
+
+            <a href="#security" class="nav-item">
+                <span>◉</span>
+                Security
+            </a>
+
+            <a href="#activity" class="nav-item">
+                <span>◷</span>
+                Activity Logs
+            </a>
+
+            <a href="#" class="nav-item">
+                <span>⚙</span>
+                Settings
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+
+                <div>
+                    <strong>All systems operational</strong>
+                    <small>CloudDeploy services are healthy</small>
+                </div>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">MA</div>
+
+                <div>
+                    <strong>Developer</strong>
+                    <small>Cloud Engineer</small>
+                </div>
+
+                <span>⋮</span>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">Workspace / Dashboard</p>
+                <h1>Good evening, Developer 👋</h1>
+            </div>
+
+            <div class="top-actions">
+
+                <button class="icon-button" title="Notifications">
+                    ♧
+                    <span class="notification"></span>
+                </button>
+
+                <button class="deploy-button" id="deployButton">
+                    <span>+</span>
+                    Deploy Project
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span></span>
+                    DEVOPS AUTOMATION PLATFORM
+                </div>
+
+                <h2>
+                    Automate.
+                    <span>Deploy.</span>
+                    Scale.
+                </h2>
+
+                <p>
+                    Build reliable deployment workflows with automated
+                    CI/CD, containerization, security scanning and
+                    cloud infrastructure.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="primary-button" id="heroDeploy">
+                        Start Deployment
+                        <span>→</span>
+                    </button>
+
+                    <button class="secondary-button" id="pipelineButton">
+                        View Pipeline
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="orb orb-one"></div>
+                <div class="orb orb-two"></div>
+
+                <div class="terminal-card">
+
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <i></i>
+                            <i></i>
+                            <i></i>
+                        </div>
+
+                        <span>deployment.log</span>
+
+                        <span class="live">● LIVE</span>
+                    </div>
+
+                    <div class="terminal-body">
+
+                        <p>
+                            <span class="green">✓</span>
+                            GitHub repository connected
+                        </p>
+
+                        <p>
+                            <span class="green">✓</span>
+                            Jenkins pipeline triggered
+                        </p>
+
+                        <p>
+                            <span class="green">✓</span>
+                            Docker image built
+                        </p>
+
+                        <p>
+                            <span class="green">✓</span>
+                            Security scan completed
+                        </p>
+
+                        <p>
+                            <span class="blue">→</span>
+                            Deploying to AWS ECS...
+                        </p>
+
+                        <div class="progress">
+                            <div></div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- STATS -->
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+                    <span>Total Deployments</span>
+                    <div class="stat-icon blue-icon">↗</div>
+                </div>
+
+                <h3 data-count="128">0</h3>
+
+                <p>
+                    <span class="positive">+12.5%</span>
+                    from last month
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+                    <span>Successful Builds</span>
+                    <div class="stat-icon green-icon">✓</div>
+                </div>
+
+                <h3 data-count="124">0</h3>
+
+                <p>
+                    <span class="positive">96.8%</span>
+                    success rate
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+                    <span>Active Containers</span>
+                    <div class="stat-icon purple-icon">◈</div>
+                </div>
+
+                <h3 data-count="8">0</h3>
+
+                <p>
+                    <span class="positive">Healthy</span>
+                    across ECS
+                </p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-top">
+                    <span>System Uptime</span>
+                    <div class="stat-icon orange-icon">◉</div>
+                </div>
+
+                <h3>99.9%</h3>
+
+                <p>
+                    <span class="positive">Excellent</span>
+                    availability
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIPELINE -->
+        <section class="section-card" id="pipeline">
+
+            <div class="section-header">
+
+                <div>
+                    <p class="section-label">AUTOMATION</p>
+                    <h2>CI/CD Pipeline</h2>
+                    <p>Latest production deployment workflow</p>
+                </div>
+
+                <div class="pipeline-status">
+                    <span></span>
+                    Pipeline healthy
+                </div>
+
+            </div>
+
+
+            <div class="pipeline">
+
+                <div class="pipeline-step completed">
+
+                    <div class="step-icon">⌘</div>
+
+                    <strong>GitHub</strong>
+                    <small>Source</small>
+
+                    <span class="check">✓</span>
+
+                </div>
+
+                <div class="connector completed-line"></div>
+
+
+                <div class="pipeline-step completed">
+
+                    <div class="step-icon">⚙</div>
+
+                    <strong>Jenkins</strong>
+                    <small>Build</small>
+
+                    <span class="check">✓</span>
+
+                </div>
+
+                <div class="connector completed-line"></div>
+
+
+                <div class="pipeline-step completed">
+
+                    <div class="step-icon">◉</div>
+
+                    <strong>SonarQube</strong>
+                    <small>Quality</small>
+
+                    <span class="check">✓</span>
+
+                </div>
+
+                <div class="connector completed-line"></div>
+
+
+                <div class="pipeline-step completed">
+
+                    <div class="step-icon">🛡</div>
+
+                    <strong>Trivy</strong>
+                    <small>Security</small>
+
+                    <span class="check">✓</span>
+
+                </div>
+
+                <div class="connector completed-line"></div>
+
+
+                <div class="pipeline-step completed">
+
+                    <div class="step-icon">◇</div>
+
+                    <strong>Docker</strong>
+                    <small>Container</small>
+
+                    <span class="check">✓</span>
+
+                </div>
+
+                <div class="connector completed-line"></div>
+
+
+                <div class="pipeline-step completed">
+
+                    <div class="step-icon">☁</div>
+
+                    <strong>AWS ECR</strong>
+                    <small>Registry</small>
+
+                    <span class="check">✓</span>
+
+                </div>
+
+                <div class="connector active-line"></div>
+
+
+                <div class="pipeline-step running">
+
+                    <div class="step-icon">▲</div>
+
+                    <strong>AWS ECS</strong>
+                    <small>Deploy</small>
+
+                    <span class="spinner"></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TWO COLUMN -->
+        <section class="grid-two">
+
+
+            <!-- DEPLOYMENTS -->
+            <div class="section-card" id="deployments">
+
+                <div class="section-header compact">
+
+                    <div>
+                        <p class="section-label">RELEASES</p>
+                        <h2>Recent Deployments</h2>
+                    </div>
+
+                    <button class="text-button">View all →</button>
+
+                </div>
+
+
+                <div class="deployment-list">
+
+                    <div class="deployment">
+
+                        <div class="deployment-icon success">✓</div>
+
+                        <div class="deployment-info">
+
+                            <strong>production-v2.4</strong>
+
+                            <span>
+                                main · 8f42a1c · 4 minutes ago
+                            </span>
+
+                        </div>
+
+                        <span class="badge success-badge">
+                            Success
+                        </span>
+
+                    </div>
+
+
+                    <div class="deployment">
+
+                        <div class="deployment-icon success">✓</div>
+
+                        <div class="deployment-info">
+
+                            <strong>production-v2.3</strong>
+
+                            <span>
+                                main · 72ac91e · 38 minutes ago
+                            </span>
+
+                        </div>
+
+                        <span class="badge success-badge">
+                            Success
+                        </span>
+
+                    </div>
+
+
+                    <div class="deployment">
+
+                        <div class="deployment-icon warning">↻</div>
+
+                        <div class="deployment-info">
+
+                            <strong>staging-v1.8</strong>
+
+                            <span>
+                                develop · 92bf81d · 2 hours ago
+                            </span>
+
+                        </div>
+
+                        <span class="badge running-badge">
+                            Running
+                        </span>
+
+                    </div>
+
+
+                    <div class="deployment">
+
+                        <div class="deployment-icon success">✓</div>
+
+                        <div class="deployment-info">
+
+                            <strong>production-v2.2</strong>
+
+                            <span>
+                                main · 61df32a · 5 hours ago
+                            </span>
+
+                        </div>
+
+                        <span class="badge success-badge">
+                            Success
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFRASTRUCTURE -->
+            <div class="section-card" id="infrastructure">
+
+                <div class="section-header compact">
+
+                    <div>
+                        <p class="section-label">AWS CLOUD</p>
+                        <h2>Infrastructure</h2>
+                    </div>
+
+                    <span class="region">
+                        ap-south-1
+                    </span>
+
+                </div>
+
+
+                <div class="infra-list">
+
+                    <div class="infra-item">
+
+                        <div class="infra-symbol">▲</div>
+
+                        <div>
+                            <strong>ECS Cluster</strong>
+                            <small>8 running tasks</small>
+                        </div>
+
+                        <span class="health">
+                            ● Healthy
+                        </span>
+
+                    </div>
+
+
+                    <div class="infra-item">
+
+                        <div class="infra-symbol">◇</div>
+
+                        <div>
+                            <strong>ECR Repository</strong>
+                            <small>12 image versions</small>
+                        </div>
+
+                        <span class="health">
+                            ● Ready
+                        </span>
+
+                    </div>
+
+
+                    <div class="infra-item">
+
+                        <div class="infra-symbol">↔</div>
+
+                        <div>
+                            <strong>Load Balancer</strong>
+                            <small>Traffic routing active</small>
+                        </div>
+
+                        <span class="health">
+                            ● Active
+                        </span>
+
+                    </div>
+
+
+                    <div class="infra-item">
+
+                        <div class="infra-symbol">◉</div>
+
+                        <div>
+                            <strong>CloudWatch</strong>
+                            <small>Monitoring enabled</small>
+                        </div>
+
+                        <span class="health">
+                            ● Online
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECURITY -->
+        <section class="section-card security-card" id="security">
+
+            <div class="section-header compact">
+
+                <div>
+                    <p class="section-label">SECURITY</p>
+                    <h2>Security Overview</h2>
+                </div>
+
+                <span class="secure-badge">
+                    🛡 Secure
+                </span>
+
+            </div>
+
+
+            <div class="security-grid">
+
+                <div class="security-item">
+
+                    <div class="security-icon">✓</div>
+
+                    <div>
+                        <strong>Trivy Scan</strong>
+                        <span>No critical vulnerabilities</span>
+                    </div>
+
+                    <strong class="security-score">98%</strong>
+
+                </div>
+
+
+                <div class="security-item">
+
+                    <div class="security-icon">✓</div>
+
+                    <div>
+                        <strong>Code Quality</strong>
+                        <span>SonarQube quality gate passed</span>
+                    </div>
+
+                    <strong class="security-score">A</strong>
+
+                </div>
+
+
+                <div class="security-item">
+
+                    <div class="security-icon">✓</div>
+
+                    <div>
+                        <strong>Container Security</strong>
+                        <span>Image scan completed</span>
+                    </div>
+
+                    <strong class="security-score">Passed</strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACTIVITY -->
+        <section class="section-card activity-card" id="activity">
+
+            <div class="section-header compact">
+
+                <div>
+                    <p class="section-label">MONITORING</p>
+                    <h2>Recent Activity</h2>
+                </div>
+
+                <span class="live-label">
+                    ● LIVE
+                </span>
+
+            </div>
+
+
+            <div class="activity-list">
+
+                <div class="activity-item">
+
+                    <span class="activity-dot success-dot"></span>
+
+                    <div>
+                        <strong>Deployment completed</strong>
+                        <p>production-v2.4 was deployed successfully.</p>
+                    </div>
+
+                    <time>4m ago</time>
+
+                </div>
+
+
+                <div class="activity-item">
+
+                    <span class="activity-dot blue-dot"></span>
+
+                    <div>
+                        <strong>Docker image pushed</strong>
+                        <p>clouddeploy:v2.4 pushed to ECR.</p>
+                    </div>
+
+                    <time>5m ago</time>
+
+                </div>
+
+
+                <div class="activity-item">
+
+                    <span class="activity-dot purple-dot"></span>
+
+                    <div>
+                        <strong>Security scan passed</strong>
+                        <p>Trivy completed vulnerability analysis.</p>
+                    </div>
+
+                    <time>6m ago</time>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+
+            <p>
+                © 2026 CloudDeploy · DevOps Automation Platform
+            </p>
+
+            <div>
+                <span>GitHub</span>
+                <span>Documentation</span>
+                <span>System Status</span>
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- DEPLOY MODAL -->
+<div class="modal-overlay" id="deployModal">
+
+    <div class="modal">
+
+        <button class="close-modal" id="closeModal">×</button>
+
+        <div class="modal-icon">🚀</div>
+
+        <p class="section-label">NEW DEPLOYMENT</p>
+
+        <h2>Deploy your application</h2>
+
+        <p>
+            Start a new CI/CD deployment through the CloudDeploy pipeline.
+        </p>
+
+        <div class="form-group">
+
+            <label>Environment</label>
+
+            <select id="environment">
+
+                <option>Production</option>
+                <option>Staging</option>
+                <option>Development</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Branch</label>
+
+            <select>
+
+                <option>main</option>
+                <option>develop</option>
+                <option>feature/new-release</option>
+
+            </select>
+
+        </div>
+
+        <button class="primary-button full" id="confirmDeploy">
+            Start Deployment →
+        </button>
+
+    </div>
+
+</div>
+
+
+<div class="toast" id="toast">
+
+    <span>✓</span>
+
+    <div>
+        <strong>Deployment started</strong>
+        <small>Jenkins pipeline has been triggered.</small>
+    </div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
